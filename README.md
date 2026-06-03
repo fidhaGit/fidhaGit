@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
   <table border="0" width="100%" >
     <tr>
       <td width="50%" align="left" valign="middle" style="border: none;">
@@ -61,4 +61,113 @@
   <a href="https://www.linkedin.com/in/fidha-vk/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:fidhavk251@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
+ -->
 
+ 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=C9A84C&height=120&section=header&fontSize=0" width="100%"/>
+
+</div>
+
+<div align="center">
+  <h1>Ayisha Fidha VK</h1>
+  <p><em>Full Stack Developer &nbsp;·&nbsp;  Python  </em></p>
+
+  <a href="https://github.com/fidhaGit">
+    <img src="https://img.shields.io/badge/GitHub-fidhaGit-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/fidha-vk/">
+    <img src="https://img.shields.io/badge/LinkedIn-fidha--vk-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="mailto:fidhavk251@gmail.com">
+    <img src="https://img.shields.io/badge/Email-fidhavk251@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Location-India-C9A84C?style=flat-square"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Open%20To-Collaboration-2ea44f?style=flat-square"/>
+
+</div>
+
+<br/>
+
+---
+
+### About
+
+I am a **Full Stack Developer** with a focus on building modern SaaS-style interfaces and scalable backend systems. I create products that are technically rigorous, visually refined, and built to last. Currently deepening expertise in **AI Engineering** — integrating large language models and intelligent pipelines into full-stack applications.
+
+```
+Currently building  →  High-performance multi-tenant SaaS management systems
+Currently learning  →  AI Engineering · LLMs · RAG · Agent frameworks
+Design philosophy   →  Minimalist aesthetics · clean code · premium craft
+```
+
+---
+
+### Tech Stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+
+
+**Tools**
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chart.js&logoColor=white)
+
+---
+
+### GitHub Stats
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=fidhaGit&show_icons=true&theme=transparent&title_color=C9A84C&icon_color=C9A84C&text_color=9A9489&border_color=2a2a2a&hide_border=false&count_private=true" />
+&nbsp;&nbsp;
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fidhaGit&layout=compact&theme=transparent&title_color=C9A84C&text_color=9A9489&border_color=2a2a2a&hide_border=false" />
+
+</div>
+
+---
+
+### What I'm Working On
+
+| Status | Focus |
+|--------|-------|
+| 🔨 Building | Multi-tenant SaaS management system with advanced tenant isolation and analytics |
+| 📚 Learning | AI Engineering — LLMs, RAG pipelines, agent frameworks, prompt engineering |
+| 💬 Available for | Full stack collaboration, SaaS products, AI-integrated applications |
+
+---
+
+<div align="center">
+
+*Transforming complex ideas into elegant, high-performance digital experiences.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=C9A84C&height=80&section=footer" width="100%"/>
+
+</div>
